@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto+Serif:ital,opsz,wght@0,8..144,100..900;1,8..144,100..900&display=swap" rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>bato bato pick</title>
+  <link rel="stylesheet" href="bato.css">
+</head>
+<body>
+
+  <div class="game" id="game">
+    <div class="container">
+      <div><p id="player1">PLAYER 1</p></div>
+    </div>
+    <div class="container">
+      <button id="rockp1" class="weapon" data-player="1" data-weapon="rock"><p>🪨</p></button>
+      <button id="paperp1" class="weapon" data-player="1" data-weapon="paper"><p>📄</p></button>
+      <button id="scissorsp1" class="weapon" data-player="1" data-weapon="scissors"><p>✂️</p></button>
+    </div>
+    <div class="vs-container"><h1>VS</h1></div>
+    <div class="container">
+      <button id="rockp2" class="weapon" data-player="2" data-weapon="rock"><p>🪨</p></button>
+      <button id="paperp2" class="weapon" data-player="2" data-weapon="paper"><p>📄</p></button>
+      <button id="scissorsp2" class="weapon" data-player="2" data-weapon="scissors"><p>✂️</p></button>
+    </div>
+    <div class="container">
+      <div><p id="player2">PLAYER 2</p></div>
+    </div>
+  </div>
+  <script src="bato.js"></script>
+</body>
+</html>
